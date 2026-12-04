@@ -54,7 +54,7 @@ jobs:
       - name: Get the server
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: nikossvnk/ciphwren-server
+          repository: ciphwren/ciphwren-server
           path: server
           persist-credentials: false
 
@@ -72,7 +72,7 @@ jobs:
       - name: Get etebase-rs
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: nikossvnk/etebase-rs
+          repository: ciphwren/etebase-rs
           ref: ${{ steps.etebase.outputs.rev }}
           path: etebase-rs
           persist-credentials: false
