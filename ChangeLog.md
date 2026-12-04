@@ -1,8 +1,9 @@
 # Changelog
 
 ## Unreleased
+* Moved to github.com/ciphwren; depends on etebase-rs as the `ciphwren-etebase` crate (library name still `etebase`).
 * **Breaking:** remove `etebase_get_default_server_url()`: there's no default server anymore.
-* Use the fork's etebase-rs (`nikossvnk/etebase-rs` master), which fixes content with duplicate chunks
+* Use the fork's etebase-rs (`ciphwren/etebase-rs` master), which fixes content with duplicate chunks
   (a repeated run of 16 KiB or more in one item couldn't be read back).
 * `etebase_client_check_etebase_server()` uses `Client::is_server_valid()`.
 * Fix `etebase_signed_invitation_get_from_username()`: the string had no terminating NUL, so reading it

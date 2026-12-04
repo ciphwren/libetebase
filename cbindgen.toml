@@ -106,5 +106,5 @@ prefix_with_name = true
 
 [parse]
 parse_deps = true
-include = ["etebase"]
-extra_bindings = ["etebase"]
+include = ["ciphwren-etebase"]
+extra_bindings = ["ciphwren-etebase"]

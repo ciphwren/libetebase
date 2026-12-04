@@ -166,6 +166,24 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 
 [[package]]
+name = "ciphwren-etebase"
+version = "0.6.1"
+source = "git+https://github.com/ciphwren/etebase-rs?rev=d9e9072a2104b66cbf198579fa00002d9ccc285d#d9e9072a2104b66cbf198579fa00002d9ccc285d"
+dependencies = [
+ "libsodium-rs",
+ "openssl",
+ "openssl-sys",
+ "remove_dir_all",
+ "reqwest",
+ "rle-decode-fast",
+ "rmp-serde",
+ "serde",
+ "serde_bytes",
+ "serde_repr",
+ "url",
+]
+
+[[package]]
 name = "clap"
 version = "4.6.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -318,24 +336,6 @@ checksum = "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776"
 dependencies = [
  "libc",
  "windows-sys 0.61.2",
-]
-
-[[package]]
-name = "etebase"
-version = "0.6.1"
-source = "git+https://github.com/nikossvnk/etebase-rs?rev=3ae5348bdf29aaa2f4733f3b88d2bb5b27d330e3#3ae5348bdf29aaa2f4733f3b88d2bb5b27d330e3"
-dependencies = [
- "libsodium-rs",
- "openssl",
- "openssl-sys",
- "remove_dir_all",
- "reqwest",
- "rle-decode-fast",
- "rmp-serde",
- "serde",
- "serde_bytes",
- "serde_repr",
- "url",
 ]
 
 [[package]]
@@ -805,7 +805,7 @@ name = "libetebase"
 version = "0.5.8"
 dependencies = [
  "cbindgen",
- "etebase",
+ "ciphwren-etebase",
 ]
 
 [[package]]

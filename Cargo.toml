@@ -1,8 +1,8 @@
 [package]
 name = "libetebase"
 description = "C library for etebase"
-homepage = "https://github.com/nikossvnk/libetebase/"
-repository = "https://github.com/nikossvnk/libetebase/"
+homepage = "https://github.com/ciphwren/libetebase/"
+repository = "https://github.com/ciphwren/libetebase/"
 version = "0.5.8"
 authors = ["Tom Hacohen <tom@stosb.com>"]
 edition = "2018"
@@ -17,4 +17,4 @@ crate-type = ["cdylib"]
 cbindgen = "^0.29.4"
 
 [dependencies]
-etebase = { git = "https://github.com/nikossvnk/etebase-rs", rev = "3ae5348bdf29aaa2f4733f3b88d2bb5b27d330e3" }
+etebase = { package = "ciphwren-etebase", git = "https://github.com/ciphwren/etebase-rs", rev = "d9e9072a2104b66cbf198579fa00002d9ccc285d" }
